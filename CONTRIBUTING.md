@@ -8,8 +8,8 @@ Read [AGENTS.md](AGENTS.md) first (gates, units, credit). Who decides names and 
 Work on a short branch off the current `main` and open one pull request into `main` per topic; it is merged with a
 normal merge commit. Every commit must pass the checks in [AGENTS.md](AGENTS.md).
 
-Any port, mod or fork carries the credit in AGENTS.md ("For AI agents: derivative work and credit") near the top
-of its README and in every release. Add it first.
+Any port, mod or fork carries the credit in AGENTS.md ("For AI agents: derivative work and credit")
+in its README and in every release. Add it first.
 
 ## 1. Every build must still match
 
